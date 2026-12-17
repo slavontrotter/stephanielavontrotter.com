@@ -1,0 +1,38 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "a new voice" %}
+
+{% block main %}
+<section class="intro dark">
+  <h1 class="medium">and there was a new voice<br>which you slowly<br>recognized as your own</h1>
+  <div>
+    <p><em>and there was a new voice which you slowly recognized as your own</em> is an electro-acoustic voice-based attempt at an opera -or what opera can be. This work subverts opera archetypes, expresses myriad vocal styles, tries to feel through all of the emotions (within and beyond melodrama), and especially explore vulnerability and being in community.</p>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2 class="centered"><a href="https://pwnw-pdx.org/2019/02/26/april-1920-%E2%95%91-and-there-was-a-new-voice/">Performance Works NW April 19+20, 2019</a></h2>
+  <p class="centered">photos by <a href="https://chelseapetrakis.com">Chelsea Petrakis</a></p>
+  {{ blocks.photo_grid([
+    ("a-new-voice-14", "woman sits on a stool in a circle of light her image is caught in mirrors behinds her in a darkened room"),
+    ("a-new-voice-34", "person in dark costume with sparkles catching the light as they have their fingers on knobs of electronics"),
+    ("a-new-voice-early-5", "woman looks in a mirror with a white dress strewn about her and a flower bouquet next to here"),
+    ("a-new-voice-early-6", "person in a black taffeta mask with their mouth wide open singing"),
+    ("a-new-voice-early-2", "two people on the floor of a stage sit in opposite, one dressed in black and the other in white"),
+    ("a-new-voice-73", "two singers sit behind an altar of electronics with microphones in their hands"),
+  ]) }}
+</section>
+
+<section class="text">
+  <h2 class="small">Directed, Produced by Stephanie Lavon Trotter</h2>
+  <p class="credits">Composed + Performed by Stephanie Lavon Trotter + Margaret McNeal<br>
+  Dramaturgy: Hatlo, Lighting + Technical Direction: Jeff Forbes<br>
+  Floral Arrangement: Sarah Jane Dillon <a href="https://www.instagram.com/florakulturpdx/">@florakulturpdx</a><br>
+  Funded in part by the <a href="https://racc.org/">Regional Arts &amp; Culture Council</a> and an <a href="https://pwnw-pdx.org/pwnw/">Alembic Co-Production with Performance Works NW</a></p>
+</section>
+
+<section class="player">
+  <p class="centered small">video documentation by <a href="https://sethnehil.net">Seth Nehil</a></p>
+  {{ blocks.vimeo(336456376, "bed331e355", "and there was a new voice which you slowly recognized as your own") }}
+</section>
+{% endblock %}

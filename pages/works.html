@@ -1,0 +1,29 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "works" %}
+
+{# page, title, photo, what the photo shows, and the part of the photo to keep in view if it isn't the middle #}
+{% set works = [
+  ("end-of-the-world", "nothing's really easy about the end of the world", "end-of-the-world-92", "among a sea of garbage two people stand, stranded on a white box in a white theater"),
+  ("a-new-voice", "and there was a new voice which you slowly recognized as your own", "a-new-voice-mirror", "a close up of a woman's face, she holds two shards of glass that capture a shadow figure watching her"),
+  ("sight-shadow", "Sight Shadow", "sight-shadow-3193", "two figures in the background are lit from underneath casting shadows on a rounded ceiling in a theater"),
+  ("grosso-cazzo", "grosso cazzo: un'opera della signora", "grosso-cazzo-petrakis-3", "a person in a sleeping bag stands on stairs on a stage pushing small white balloons out of the sleeping bag"),
+  ("attempt", "ATTEMPT//", "attempt-collage", "strips of images in abstraction create a collage", "43% 50%"),
+  ("conversation-with-a-room", "conversations with a room", "conversation-with-a-room-0145", "a woman stands facing a corner of a room, two people sit looking away from her in a room of a house"),
+  ("waiting-to-be-moved", "waiting to be moved", "waiting-to-be-moved-1", "in a large gallery space a two performers dressed in black stand very close to one another as other performers are spread across the room"),
+  ("albums-and-improvisations", "solo albums, compositions, and improvisations", "spin", "a woman spins on a patch of grass in a yard, her image is multiplied and overlayed"),
+  ("noise-concerns", "Noise Concerns", "noise-concerns-conway-2", "a blurry scene of reds and blues captures two performers on stage"),
+  ("trottertrotter", "TROTTERtrotter", "trottertrotter-paper-masks", "a man and a woman stand with paper masks in a parking lot of a roller rink as a neon sign looms above"),
+] %}
+
+{% block main %}
+<h1 class="visually-hidden">works</h1>
+<section class="tiles">
+  {% for work in works %}
+  <a href="{{ work[0] }}">
+    {{ blocks.photo(work[2], work[3], focus=work[4] | default(""), sizes="(min-width: 1600px) 612px, (min-width: 1250px) 492px, (min-width: 840px) 43vw, 90vw") }}
+    <h2>{{ work[1] }}</h2>
+  </a>
+  {% endfor %}
+</section>
+{% endblock %}

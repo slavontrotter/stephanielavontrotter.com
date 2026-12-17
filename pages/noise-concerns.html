@@ -1,0 +1,33 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "Noise Concerns" %}
+
+{% block main %}
+<section class="side-by-side">
+  {{ blocks.photo("noise-concerns-conway-1", "a person sits singing as another person stands on a stool playing a 10-ft saw as a video of contemporary dance displays behind them") }}
+  <div>
+    <h1>Noise Concerns</h1>
+    <p>Noise Concerns is Dan Sasaki (percussion) and stephanie lavon trotter (electro-acoustic voice), who create out-of-this-world sonic landscapes through free-improvisation and open scores, bringing together their shared experiences in experimental noise, free-improv, Opera, and performance art.</p>
+  </div>
+</section>
+
+<section class="player">
+  {{ blocks.bandcamp("album=961154231", "ruminations by Noise Concerns") }}
+</section>
+
+<section class="player">
+  {{ blocks.bandcamp("album=2074536925", "noisy by Noise Concerns") }}
+</section>
+
+<section class="player">
+  {{ blocks.bandcamp("album=4060548854", "You don't need what you already have by Noise Concerns") }}
+</section>
+
+<section class="player">
+  {{ blocks.bandcamp("album=2554451588", "noise by post by Noise Concerns") }}
+</section>
+
+<section class="player">
+  {{ blocks.bandcamp("album=575782170", "Live at No Fun by Noise Concerns") }}
+</section>
+{% endblock %}

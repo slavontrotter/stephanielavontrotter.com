@@ -1,0 +1,29 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "TROTTERtrotter" %}
+
+{% block main %}
+<section class="side-by-side mirrored square">
+  {{ blocks.photo("trottertrotter-gallery", "two performers stand in a honey-lit gallery with many instruments", focus="50% 38%") }}
+  <div>
+    <h1>TROTTERtrotter</h1>
+    <p>a collaboration between brother- sister duo Nick and Stephanie Trotter. Their work broaches the tropes of Pop Music, Opera, Electronic Music, and Free Improv, creating sounds decentered from the rote categories these Caps usually imply. The result is voice as instrument, instrument as voice, a duet for deep (and shallow) listening.</p>
+  </div>
+</section>
+
+<section class="side-by-side">
+  {{ blocks.bandcamp("album=2850070656", "Pssst ... by TROTTERtrotter", large=true) }}
+  <div>
+    <p>TROTTERtrotter improvises [and/or] composes [and/or] performs:<br>
+    <em>it is enough to become an instrument or it is enough to become instrumental</em> (58min, recorded 2012), <em>see phantom sounds chronically corroborated</em> (live performance/sound installation, Nov 2013), and <em>Pssst</em> ... (1hr54min, released March 2014).</p>
+  </div>
+</section>
+
+<section class="player">
+  {{ blocks.bandcamp("album=279945314", "it is enough to become an instrument or it is enough to become instrumental by TROTTERtrotter") }}
+</section>
+
+<section class="player">
+  {{ blocks.bandcamp("album=1380237543", "see phantom sounds chronically corraborated LIVE 2013 by TROTTERtrotter") }}
+</section>
+{% endblock %}

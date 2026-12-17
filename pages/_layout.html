@@ -1,0 +1,88 @@
+{# The frame around every page: head, menu and footer. Each page sets its own title, and a description if it has one. #}
+{% import "_blocks.html" as blocks %}
+{% set menu = [("./", "here"), ("about", "about"), ("works", "works"), ("upcoming", "upcoming")] %}
+{% set blog = "https://soundofconscience.blogspot.com/" %}
+{% set full_title = title ~ " | stephanie lavon trotter" if title is defined else "stephanie lavon trotter" %}
+{# Always the real site, even on a test copy, so search engines know which is the original. #}
+{% set address = real_site ~ "/" ~ ("" if page == "index" else page) %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page == "404" %}
+  <base href="{{ site_url }}/">
+  {% endif %}
+  <title>{{ full_title }}</title>
+  {% if description is defined %}
+  <meta name="description" content="{{ description }}">
+  {% endif %}
+  {% if page != "404" %}
+  <link rel="canonical" href="{{ address }}">
+  <meta property="og:url" content="{{ address }}">
+  {% endif %}
+  <meta property="og:title" content="{{ full_title }}">
+  <meta property="og:site_name" content="stephanie lavon trotter">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="static/icon.png">
+  <link rel="apple-touch-icon" href="static/icon.png">
+  <link rel="preload" href="static/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="static/style.css">
+  <script src="static/site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-name" href="./">stephanie lavon trotter</a>
+  <nav class="main-menu" aria-label="main">
+    {% for link, label in menu %}
+    <a href="{{ link }}"{% if link == page or (link == "./" and page == "index") %} aria-current="page"{% endif %}>{{ label }}</a>
+    {% endfor %}
+  </nav>
+  <a class="button" href="{{ blog }}">blog</a>
+  <button class="menu-button icon-button" popovertarget="menu" aria-label="open menu">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+</header>
+
+{# The phone menu. The browser opens and closes it by itself, without a script. #}
+<nav class="phone-menu" id="menu" popover aria-label="menu">
+  <button class="icon-button" popovertarget="menu" popovertargetaction="hide" aria-label="close menu">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+  {% for link, label in menu %}
+  <a href="{{ link }}">{{ label }}</a>
+  {% endfor %}
+  <a class="button" href="{{ blog }}">blog</a>
+</nav>
+
+<main>
+{% block main %}{% endblock %}
+</main>
+
+<footer class="site-footer">
+  <div class="footer-links">
+    <a class="name-strip" href="./">{{ blocks.photo("name-strip", "stephanie lavon trotter", sizes="(min-width: 1250px) 492px, 50vw") }}</a>
+    <nav aria-label="footer">
+      {% for link, label in menu %}
+      <a href="{{ link }}">{{ label }}</a>
+      {% endfor %}
+    </nav>
+    <div class="social">
+      <a href="mailto:s.lavon.trotter@gmail.com" aria-label="email">
+        <svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a2 2 0 0 1 2 2v.6l-12 7-12-7V6a2 2 0 0 1 2-2zM0 9l12 7 12-7v9a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/stephanielavontrotter" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.5"/><path d="M17.5 6.5h.01"/></svg>
+      </a>
+      <a href="https://vimeo.com/slavontrotter" aria-label="Vimeo">
+        <svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.9765 6.4168c-.105 2.338-1.739 5.5429-4.894 9.6088-3.2679 4.247-6.0258 6.3699-8.2898 6.3699-1.409 0-2.578-1.294-3.553-3.881l-1.9179-7.1138c-.719-2.584-1.488-3.878-2.312-3.878-.179 0-.806.378-1.8809 1.132l-1.129-1.457a315.06 315.06 0 003.501-3.1279c1.579-1.368 2.765-2.085 3.5539-2.159 1.867-.18 3.016 1.1 3.447 3.838.465 2.953.789 4.789.971 5.5069.5389 2.45 1.1309 3.674 1.7759 3.674.502 0 1.256-.796 2.265-2.385 1.004-1.589 1.54-2.797 1.612-3.628.144-1.371-.395-2.061-1.614-2.061-.574 0-1.167.121-1.777.391 1.186-3.8679 3.434-5.7568 6.7619-5.6368 2.4729.06 3.6279 1.664 3.4929 4.7969z"/></svg>
+      </a>
+    </div>
+  </div>
+  <p class="copyright">© <span id="year">{{ today.year }}</span></p>
+</footer>
+
+</body>
+</html>

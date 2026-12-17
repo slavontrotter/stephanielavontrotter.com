@@ -1,0 +1,24 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "about" %}
+{% set description = "stephanie lavon trotter works with sound and movement, silence and stillness. a vocalist, improviser, composer in Portland, OR." %}
+
+{% block main %}
+<section class="text">
+  <h1 class="small">stephanie lavon trotter works with sound and movement, silence and stillness. she is a vocalist, improviser, composer, and <a href="http://www.deepgroundwellness.com/">bodyworker</a>.</h1>
+  <p>Passionate about the creation of new music, and inventive experiences, she is never content to parrot old roles or to entrench dead styles. stephanie has extended her classical operatic training with a fresh palette of sounds through improvisation and open scores, performing in alternative venues, either by herself or with artists of all disciplines and backgrounds. she especially loves sharing her craft and creating with ensembles built around performers of different experience. stephanie is interested in the ways we sound and how our soundings represent us, also with the connection and exchange that can happen on a stage or on the street. She has been fortunate enough to explore these ideas in a number of workshops and residencies with Otto Muller, Andrea Parkins, Marina Abramović, Gino Robair, and Anthony Braxton.</p>
+  <p>stephanie is based in Portland, OR. she holds an MFA in Interdisciplinary Arts from Goddard College (2014) and a B.Mus. in Vocal Performance from Cornish College of the Arts (2008).</p>
+</section>
+
+<section class="gallery">
+  {{ blocks.photo_grid([
+    ("no-bozos", "a close up of a performer with a serious face and a shirt that reads NO BOZOS!"),
+    ("kneeling-singing", "a person in brightly colored clothes kneels singing with their mouth wide open"),
+    ("grosso-cazzo-23", "a person stands in their underwear on a stage lit blue hands out mid-song"),
+    ("sight-shadow-3187", "a person dances in a clear cape that is brightly and lastly shadows in the theater"),
+    ("black-gown", "a person in a black gown stand on a wooden stage staring directly at the viewer"),
+    ("grosso-cazzo-petrakis-2", "a person wrapped in a tarp as a gown promenades across a stage"),
+    ("sight-shadow-3027", "a person holds themselves by the elbows with a blank stare in a nude colored lumpy suit"),
+  ]) }}
+</section>
+{% endblock %}

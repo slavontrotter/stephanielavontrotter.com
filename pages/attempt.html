@@ -1,0 +1,25 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "ATTEMPT//" %}
+
+{% block main %}
+<section class="intro dark">
+  <h1>ATTEMPT//</h1>
+  <div>
+    <p>ATTEMPT// is a seven-volume collection of interdisciplinary works. Each of its seven folios is organized according to a broad thematic topic, and can be read either alone, as its own chap-book, or in connection with its companion volumes as a single interconnected document.</p>
+  </div>
+</section>
+
+<section class="side-by-side mirrored">
+  {{ blocks.photo("attempt-homage", "an image with an overlap of a score titled homage, the figures in the image are portraying pussy riot and guerrilla girls") }}
+  <div>
+    <p><em>"Full of jarring juxtapositions, and seemingly impossible performance instructions, and pointed critiques, this collection invites the reader/performer to participate in Stephanie’s own trenchant and heartfelt dissection of a world she approaches with rigorous and pointed ambivalence."</em> -Otto Muller</p>
+  </div>
+</section>
+
+<section class="player">
+  <h2 class="centered">ATTEMPT// July 2014 at Goddard College</h2>
+  <p class="centered">A thesis defense by Stephanie Lavon Trotter with performers and collaborators: Ananda Bena-Weber, Christie Dennis Negri, Catharine Slusar, Amy Piantaggini, Jessie Hurkes, Hanna Satterlee, Alison Vodnoy Wolf, Donia Dhanya Salem, Sharon Penz, Christine Brubaker, Tom Lake, Alex Greengaard, Annis Karpenko, Helen Clark, Tom DeBeauchamp, and video documentation by Josh DeMello</p>
+  {{ blocks.vimeo(103399987, "aab548f470", "ATTEMPT// July 2014") }}
+</section>
+{% endblock %}

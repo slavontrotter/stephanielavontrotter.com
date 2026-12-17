@@ -1,0 +1,36 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "end of the world" %}
+
+{% block main %}
+<section class="intro dark">
+  <h1>Nothing's really easy about the end of the world</h1>
+  <div>
+    <p>The world is on fire and drowning, water level choking, heat stifling. Do we resist it and dig underground? Or ease into it, burning up from the inside like the dinosaurs? In this work the ritualizing of the mundane, hysterical laughter, hypnotic song, and the ways in which we connect with each other renders an opera. <strong>Trotter</strong>, along with <strong>Annie Gilbert</strong> and other collaborators, utilize electro-acoustic voice, movement and video to situate us in the chaos and comforts of a dying planet.</p>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2 class="centered"><a href="https://pwnw-pdx.org/2019/10/24/dec-6-7-║-dora-gaskill-stephanie-lavon-trotter-║-split-chorus/">Performance Works NW December 6 &amp; 7, 2019</a></h2>
+  <p class="centered">photos by <a href="https://chelseapetrakis.com">Chelsea Petrakis</a></p>
+  {{ blocks.photo_grid([
+    ("end-of-the-world-72", ""),
+    ("end-of-the-world-81", ""),
+    ("end-of-the-world-74", ""),
+    ("end-of-the-world-90", ""),
+    ("end-of-the-world-106", ""),
+    ("end-of-the-world-113", ""),
+  ]) }}
+</section>
+
+<section class="text">
+  <h2 class="small">Directed, Produced + Composed by Stephanie Lavon Trotter</h2>
+  <p class="credits">in collaboration with <strong>Annie Gilbert</strong><br>
+  Video by <strong>Seth Nehil</strong></p>
+</section>
+
+<section class="player">
+  <p class="centered small">video documentation by <a href="https://sethnehil.net">Seth Nehil</a></p>
+  {{ blocks.vimeo(390004858, "bba5a7fc64", "nothing's really easy about the end of the world") }}
+</section>
+{% endblock %}

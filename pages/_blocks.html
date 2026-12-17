@@ -1,0 +1,102 @@
+{#
+  The pieces pages are made of: photos, photo grids, slideshows, videos and audio players.
+  Photos go by their file name in the photos folder, without the ending.
+#}
+
+{% set half_width = "(min-width: 1600px) 612px, (min-width: 1250px) 492px, (min-width: 600px) 46vw, 92vw" %}
+
+{# focus: which part stays in view when a photo is cropped, as "left-right top-bottom". The middle is "50% 50%". #}
+{% macro photo(name, description, focus="", sizes=half_width, first=false) %}
+{% set file = photo_sizes(name) %}
+<img src="{{ file.src }}" srcset="{{ file.srcset }}" sizes="{{ sizes }}" width="{{ file.width }}" height="{{ file.height }}" alt="{{ description }}"
+  {%- if focus %} style="object-position: {{ focus }}"{% endif %}
+  {%- if first %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>
+{%- endmacro %}
+
+
+{# The script shows these once it can make them work. #}
+{% macro arrows() %}
+<button class="arrow previous" aria-label="previous photo" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3l-9 9 9 9"/></svg>
+</button>
+<button class="arrow next" aria-label="next photo" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3l9 9-9 9"/></svg>
+</button>
+{% endmacro %}
+
+
+{# Where photos open full screen. The script fills it from the grid just before it. #}
+{% macro viewer() %}
+<dialog class="viewer" aria-label="photos">
+  <div class="slideshow">
+    <div class="slides" tabindex="0" role="group" aria-label="photos"></div>
+    {{ arrows() }}
+  </div>
+  <button class="icon-button close" aria-label="close">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+</dialog>
+{% endmacro %}
+
+
+{# Photos in two columns, filled left, right, left, right. Each opens full screen. #}
+{% macro photo_grid(photos) %}
+<div class="photo-grid" data-viewer>
+  {% for column in (photos[0::2], photos[1::2]) %}
+  {% set first = loop.index %}
+  <div>
+    {% for name, description in column %}
+    {% set number = loop.index0 * 2 + first %}
+    <a href="{{ photo_sizes(name).full }}" data-number="{{ number }}"{% if not description %} aria-label="photo {{ number }}"{% endif %}>
+      {{- photo(name, description, sizes="(min-width: 1600px) 612px, (min-width: 1250px) 492px, 46vw") -}}
+    </a>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</div>
+{{ viewer() }}
+{% endmacro %}
+
+
+{# Scores in three columns, each with a caption. Each opens full screen. #}
+{% macro score_grid(scores) %}
+<div class="score-grid" data-viewer>
+  {% for name, description, caption in scores %}
+  <figure>
+    <a href="{{ photo_sizes(name).full }}" data-number="{{ loop.index }}">{{ photo(name, description, sizes="300px") }}</a>
+    <figcaption>{{ caption }}</figcaption>
+  </figure>
+  {% endfor %}
+</div>
+{{ viewer() }}
+{% endmacro %}
+
+
+{# One photo at a time, with arrows and dots. Each photo is a name, a description, and the part to keep in view if it isn't the middle. #}
+{% macro slideshow(photos) %}
+<div class="slideshow" role="group" aria-label="slideshow">
+  <div class="slides" tabindex="0" role="group" aria-label="photos">
+    {% for item in photos %}
+    {{ photo(item[0], item[1], focus=item[2] | default(""), sizes="(min-width: 1600px) 1256px, (min-width: 1250px) 1016px, 94vw", first=loop.first) }}
+    {% endfor %}
+  </div>
+  {{ arrows() }}
+  <div class="dots" hidden>
+    {% for _ in photos %}
+    <button aria-label="photo {{ loop.index }} of {{ loop.length }}"></button>
+    {% endfor %}
+  </div>
+</div>
+{% endmacro %}
+
+
+{# number and key: the two parts of a Vimeo embed address, player.vimeo.com/video/NUMBER?h=KEY #}
+{% macro vimeo(number, key, title) %}
+<iframe class="video" src="https://player.vimeo.com/video/{{ number }}?h={{ key }}&amp;title=0&amp;byline=0&amp;portrait=0" title="{{ title }}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+{% endmacro %}
+
+
+{# item: "album=NUMBER" or "track=NUMBER", from the Bandcamp embed code. #}
+{% macro bandcamp(item, title, large=false) %}
+<iframe class="audio{{ ' large' if large }}" src="https://bandcamp.com/EmbeddedPlayer/{{ item }}/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/{{ '' if large else 'artwork=small/' }}transparent=true/" title="{{ title }}" loading="lazy"></iframe>
+{% endmacro %}

@@ -1,0 +1,86 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "albums and improvisations" %}
+
+{% block main %}
+<section class="side-by-side square">
+  {{ blocks.photo("singing-to-audience", "person sings behind an audience member that is out of focus", focus="23% 50%") }}
+  <div>
+    <h1>albums, improvisations and compositions</h1>
+    <p>stephanie lavon trotter improvises, performs in ensemble, records albums, collaborates with choreographers to create sound for performance, and stages large-scale, evening-length Operas.</p>
+  </div>
+</section>
+
+<section class="side-by-side">
+  {{ blocks.bandcamp("album=1435743100", "(can't) stop diss by stephanie lavon trotter") }}
+  <div>
+    <p><em>(can't) stop diss</em> (may 2020) reveals more imperfection, new or revived improvisational reflexes, and the fraying of past identities in stephanie's voice. these sonic explorations present such a different state of 'vulnerable' from past slt works.</p>
+  </div>
+</section>
+
+<section class="side-by-side">
+  {{ blocks.bandcamp("album=2026297329", "once bitten, twice shy by stephanie lavon trotter") }}
+  <div>
+    <p>once bitten, twice shy (dec 2013) happened in one sitting. each track an improvised live loop layered in real-time to create “a kaleidoscope of evolving and revolving vocality”, or what you might call a song.</p>
+  </div>
+</section>
+
+<section class="side-by-side">
+  {{ blocks.bandcamp("album=801948611", "a bear being ridden by a ghost by stephanie lavon trotter") }}
+  <div>
+    <p>dame's first album a bear being ridden by a ghost (may 2012) began her infatuation with the electro-acoustic exploration of the voice as a solo (or multiplied) instrument.</p>
+  </div>
+</section>
+
+<section class="text">
+  <h2 class="centered">improvisations</h2>
+</section>
+
+<section class="player">
+  {{ blocks.vimeo(303387750, "204dfceb19", "live electro-acoustic set at Open Signal") }}
+</section>
+
+<section class="text">
+  <p><strong>improvised sound collective</strong> began as a graduate school practicum project in February 2013 and continues as a practice in collecting, curating, exploring Space(s), using improvised Soundings to experience the communities around us.</p>
+  <p>Using collectively decided constraints and/or compositions, we improvise. The ensemble, led by Stephanie Lavon Trotter, leaves Space for understanding Improvisation, Composition, Performance, and Place, from the myriad musical (and non-musical) backgrounds of members.</p>
+</section>
+
+<section class="player">
+  {{ blocks.vimeo(65593569, "aea6fc99d3", "Northlich-Redmond CONDUCTION") }}
+</section>
+
+<section class="player">
+  {{ blocks.vimeo(65578501, "4c158b86f4", "3x60 + BALLOONS") }}
+</section>
+
+<section class="gallery">
+  <h2 class="centered">compositions</h2>
+  <p class="centered">a collected sampling of open scores, conceptual sonic experiences and scores written for performance from 2012 to present.</p>
+  {{ blocks.score_grid([
+    ("score-fourth-wall", "multi-layered images create a graphic conceptual score for performance", "The Fourth Wall can be a real downer (oct 2013) © stephanie lavon trotter, all photos belong to slt"),
+    ("score-so-callus", "graphic vocal score using images of Maria Callas", "so callus (sept 2013) score by stephanie lavon trotter, images courtesy of Google"),
+    ("score-disruption-and-paper", "conceptual music score", "score for disruption & paper (may 2013) © stephanie lavon trotter"),
+    ("score-flashcards-1", "vocal score with techniques used as flashcards for improvisation", "flashcards for vocal improv (apr 2012) © stephanie lavon trotter"),
+    ("score-flashcards-2", "vocal score with nonsense words", "flashcards for vocal improv 2 (mar 2013) © stephanie lavon trotter"),
+    ("score-extended-technique", "directive improvisational score for extended vocal technique", "flashcards for vocal improv (apr 2012) © stephanie lavon trotter"),
+  ]) }}
+</section>
+
+<section class="side-by-side">
+  {{ blocks.bandcamp("track=1150001420", "from the gloom comes the sun by stephanie lavon trotter") }}
+  <div>
+    <p class="olive">SCORE A (asynchronous)</p>
+    <p class="olive">To be performed by many, all at once.</p>
+    <p class="olive">To perform this score<br>
+    PRESS PLAY<br>
+    unmute yourself<br>
+    turn up the volume<br>
+    maybe, turn off your video<br>
+    LISTEN<br>
+    deeply to this sound, and these sounds,<br>
+    your sound and those around you, the others with you.</p>
+    <p class="olive">Hold the interruptions and harmonies.<br>
+    Feel them within you, a salve or sticker in this precise moment.</p>
+  </div>
+</section>
+{% endblock %}

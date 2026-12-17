@@ -1,0 +1,23 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set description = "stephanie lavon trotter uses her voice as a foundation for creating performative installations." %}
+
+{% block main %}
+<h1 class="visually-hidden">stephanie lavon trotter</h1>
+<section class="gallery">
+  {{ blocks.slideshow([
+    ("end-of-the-world-110", "person in silhouette moves across a dimly lit stage with illuminated piles of plastic garbage", "50% 74%"),
+    ("a-new-voice-early-3", "close up of a person's face, view of lips and chin, as is obscured by a black fabric mask", "50% 82%"),
+    ("trottertrotter-box", "person's head emerges from a box, as another person perches upon the box of stairs looking at the camera with arms behind them in a brightly lit white room"),
+    ("sight-shadow-capes", "three bodies in clear plastic capes entangled on the floor in a spotlight"),
+    ("trombone-and-voice", "a performer slouches with a trombone in hands reach, another sings with their head tilted as if listening"),
+    ("grosso-cazzo-petrakis-1", "a gloved arm juts out of a tarp-wrapped shape with two bluish lights casting shadows onto the wall behind"),
+    ("singing-to-audience", "a vocalist sings, lips pursed, with an audience member in view but blurry"),
+    ("attempt-prep-helen", "a person crouches in front of electronic effects pedals as a dancer jumps in a grassy area on a bright summer day"),
+    ("attempt-homage", "an image with an overlap of a score titled homage, the figures in the image are portraying pussy riot and guerrilla girls", "50% 43%"),
+    ("rainbow-demons", "a person in rainbow knit pants and a white mask lays on the ground with yarn hovering in criss-cross above", "50% 0%"),
+    ("paper-mask", "a paper mask is on display as a figure moves rapidly in performance"),
+    ("glow-lights-liz-allbee", "two figures in a dark room are illuminated by glow lights on their hands"),
+  ]) }}
+</section>
+{% endblock %}

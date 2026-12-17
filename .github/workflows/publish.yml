@@ -1,0 +1,41 @@
+name: Publish the site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # Adds a "Run workflow" button to the Actions tab.
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One at a time. A newer change waits for the one before it to finish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Check the code
+        run: uv run --frozen pytest -q
+      - name: Find the site's address
+        id: pages
+        uses: actions/configure-pages@v6
+      - name: Build the pages (mistakes in shows.txt are listed here)
+        run: uv run --frozen stephanietrotter-com build --address "$ADDRESS"
+        env:
+          ADDRESS: ${{ steps.pages.outputs.base_url }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - name: Publish
+        id: publish
+        uses: actions/deploy-pages@v5

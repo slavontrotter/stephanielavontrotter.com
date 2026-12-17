@@ -1,0 +1,29 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "upcoming" %}
+{% set description = "upcoming live performance by stephanie lavon trotter" %}
+
+{# The shows come from shows.txt. This file only decides how they look. #}
+{% block main %}
+<section class="upcoming">
+  {{ blocks.photo("wesfest-2013", "", sizes="(min-width: 600px) 50vw, 100vw", first=true) }}
+  <div>
+    <h1>upcoming</h1>
+    <ul id="upcoming-shows">
+      {% for show in upcoming %}
+      <li data-last-day="{{ show.last_day }}" data-past-date="{{ show.past_date() }}"><span class="when">{{ show.upcoming_date() }}{% if show.time %} • {{ show.time }}{% endif %}</span> • {{ show.html | safe }}</li>
+      {% endfor %}
+    </ul>
+    <p id="no-shows"{% if upcoming %} hidden{% endif %}>no upcoming shows right now</p>
+  </div>
+</section>
+
+<section class="text">
+  <h2 class="centered">past</h2>
+  <ul id="past-shows">
+    {% for show in past %}
+    <li><span class="when">{{ show.past_date() }}</span> • {{ show.html | safe }}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}

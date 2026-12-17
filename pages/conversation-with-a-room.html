@@ -1,0 +1,48 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "conversation with a room" %}
+
+{% block main %}
+<section class="intro">
+  <h1>Conversation With A Room</h1>
+  <div>
+    <p><em>Conversations with a Room</em>, is about becoming ambient room noises, the in-between sounds, and pulling apart of the Voice as a instrument of Language and the Voice as an instrument, and the moments and lengths of silence – or really, vocal stillness – to draw attention to the act of listening, and what we must do to listen well. I move through a space I'm responding to the sonic phenomena, and playing with compositional structures of cadence, repetition of phrasing, re-articulation of gestures, and vocal intonation that cues beginning/middle/end, as well as finding <em>my</em> voice within space, within me. I call them <em>conversations</em>, because it seems more casual; a <em>warm-up</em> with scales, and runs, octave reflections, and arpeggios, a <em>sonic improvisation;</em> sounds are just happening, not necessarily premeditated or scripted, but an <em>exploration</em> because I am traversing this vocal territory, this spacial territory to learn more about my voice, and the artistic possibilities that my voice and vessel hold. I consider these conversations a <em>composition</em>in the sense that it is an arrangement of sounds intentionally placed in the ether, yes they could be arranged differently, but this is their current placement. Culminating many of my own open scores, newly written songs, commissioned pieces, old "traditional" arias, I have found this work explores the iterations of myself, sounding through the index of my sonic-life.</p>
+  </div>
+</section>
+
+<section class="side-by-side">
+  {{ blocks.bandcamp("track=605769956", "Conversation with a Zoom LIVE by stephanie lavon trotter") }}
+  <div>
+    <h2>Conversation With A Zoom</h2>
+    <p class="olive">in line with the original composition "Conversation with a Room" I got to find the boundaries of the audio architecture of Zoom" LIVE recording of virtual happy hour performance hosted by PWNW April 15, 2021</p>
+    <p class="olive">video document here: <a href="https://vimeo.com/538224774">vimeo.com/538224774</a></p>
+  </div>
+</section>
+
+<section class="gallery">
+  {{ blocks.slideshow([
+    ("conversation-with-a-room-0129", "person sits on a floor singing in a small living room full of an audience"),
+    ("conversation-with-a-room-0153", "person in a white dress folds into a small ball on the floor playing a miniature music box"),
+    ("conversation-with-a-room-0140", "person in white dress kneels on the floor in the middle of a room surrounded by on-lookers"),
+    ("conversation-with-a-room-yarn-47", "person wends through orange yarn strung around on-lookers in a bright room"),
+    ("conversation-with-a-room-yarn-38", "person folds into ball singing into a resonant wood floor"),
+    ("conversation-with-a-room-yarn-58", "a person flails about close to a group of people as she rolls a ball of orange yarn"),
+  ]) }}
+</section>
+
+<section class="side-by-side">
+  {{ blocks.bandcamp("track=3653722143", "collaboration with 49 brainerd LIVE 2013 by stephanie lavon trotter") }}
+  <div>
+    <h2 class="olive">collaboration with 49 brainerd is a sound, movement, and social experiment.</h2>
+    <p class="olive">stephanie lavon trotter at BIG MOTH Music Series in Middletown, CT 11 April 2013. (LIVE)</p>
+  </div>
+</section>
+
+<section class="side-by-side">
+  {{ blocks.bandcamp("track=4148628567", "collaboration with rainbow demon(s) LIVE 2014 by stephanie lavon trotter") }}
+  <div>
+    <h2 class="olive">audio artifact of a work-in-process collaboration with <span class="blank">___________</span></h2>
+    <p class="olive">stephanie lavon trotter in Plainfield, VT 3 February 2014. (LIVE)</p>
+  </div>
+</section>
+{% endblock %}

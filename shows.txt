@@ -1,0 +1,139 @@
+# SHOWS
+#
+# To add a show: copy one of the shows under these notes, paste it on a line of its own, and change the details.
+# It doesn't matter where you put it. The site sorts shows by date, and moves each one to "past" the day after.
+#
+# Shows     date | time • what • where
+# Dates     Year-month-day. Days in a row: 2027-03-05 to 2027-03-07. Separate days: 2027-03-05, 2027-03-12
+# Links     [words to click](https://address) with no space between ] and (
+# Italics   _like this_
+# Bullet    Option+8 on a Mac, or copy this one: •
+#
+# Lines that start with # are notes to you. They don't appear on the site.
+
+2027-02-06 | with [Dina Maccabee](https://www.dinamaccabee.com) West Coast tour for [LMNO](https://protomaterial.bandcamp.com/album/lmno-lp) • Word Virus Books • Portland, OR
+2027-01-23 | 7:30pm • [Extradition Plays Byrd](https://extraditionpdx.com/epb) • Leaven Community • Portland, OR
+
+2026-12-12 | 7:30pm • [Friends After Good Sound](https://www.friendsaftergoodsound.com) Fall Concert • Leaven Community Center • Portland, OR
+2026-12-06 | 8pm • supporting Eric Theise's [_A Synesthete's Atlas_](https://erictheise.com/a-synesthete-s-atlas/) • [Boathouse Cinema](https://www.boathousemicrocinema.com/calendar/) • Portland, OR
+2026-11-14 | [workshop 10](https://pwnw-pdx.org/2026/09/07/november-14-workshop-10-sara-jaffe-chadwick-ferguson-and-loren-chasse/) • Performance Works NW • Portland, OR
+2026-09-19 | [Extradition Plays Byrd](https://extraditionpdx.com/epb) • Leaven Community • Portland, OR
+2026-08-22 | [workshop 9](https://pwnw-pdx.org/2026/06/02/august-22-workshop-9-warm-canopy-maxx-katz-and-vanessa-micale/) • Performance Works NW • Portland, OR
+2026-07-17 | [noise night quietly presents [ -------] and Time DeBeauchamp](https://pwnw-pdx.org/2026/06/09/july-17-noise-night/) • Performance Works NW • Portland, OR
+2026-06-21 | ad hoc improvisation • [Word Virus Books](https://www.wordvirusbooks.com/events-1) • Portland, OR
+2026-06-20 | [Extradition Summer Concert](https://extraditionpdx.com/calendar) • Leaven Community • Portland, OR
+2026-05-09 | [workshop 8](https://pwnw-pdx.org/2026/03/19/may-9-workshop-8/) • Performance Works NW • Portland, OR
+2026-04-18 | [Extradition Spring Concert](https://extraditionpdx.com/calendar) • Leaven Community • Portland, OR
+2026-04-04 | [Friends After Good Sound](https://www.friendsaftergoodsound.com) • Leaven Community • Portland, OR
+2026-03-31 | solo electro-acoustic voice set supporting [Sandy Ewen](https://www.sandyewen.com/improvised-music-videos/)/ [Arrington de Dionyso](https://arrington.bandcamp.com) • Wyrd Hut • Portland, OR
+2026-03-28 | [Michael Pisaro-Liu](https://www.michaelpisaro-liu.com/recordings) [trio](https://www.eventbrite.com/e/just-abovejust-below-richie-greene-matt-hannafin-michael-pisaro-liu-tickets-1984419310577?aff=oddtdtcreator) with Anthony J. Stillabower and Ben Cohen-Chen • [Mother Foucault's Bookshop](https://www.motherfoucaultsbookshop.com/calendar-grid) • Portland, OR
+2026-02-21 | [Extradition Plays Tenney](https://extraditionpdx.com/calendar) • Leaven Community • Portland, OR
+2026-02-14 | [workshop 7](https://pwnw-pdx.org/2025/12/17/february-14-workshop-7/) • Performance Works NW • Portland, OR
+
+2025-11-15 | [workshop 6](https://pwnw-pdx.org/2025/09/12/november-15-workshop-6/) • Performance Works NW • Portland, OR
+2025-11-06 | Grand Re-Opening Party! • Word Virus Books • Portland, OR
+2025-10-18 | [Extradition Fall Concert](https://extraditionpdx.com/calendar) • Leaven Community Center • Portland, OR
+2025-09-28 | with Joseph Bradshaw • Passages Bookshop • Portland, OR
+2025-08-16 | [workshop 5](https://pwnw-pdx.org/2025/06/11/august-16-workshop-5/) • Performance Works NW • Portland, OR
+2025-08-01 to 2025-08-03 | [25 Hours! Celebrating 25 Years](https://pwnw-pdx.org/2025/05/06/aug-1-3-pwnw-celebrates-25-years/) • Performance Works NW • Portland, OR
+2025-07-06 | [noise night](https://pwnw-pdx.org/2025/06/11/july-6-noise-night/) • Performance Works NW • Portland, OR
+2025-06-08 | with [Cyane](https://dolphinmidwives.bandcamp.com/album/body-of-water) and [Helen Spencer-Wallace](https://www.helenspencer-wallace.com) • Holocene • Portland, OR
+2025-05-19 | [noise night](https://pwnw-pdx.org/2025/04/20/may-19-noise-night/) • Performance Works NW • Portland, OR
+2025-04-26 | [workshop 4](https://pwnw-pdx.org/2025/03/24/april-26-workshop-4-becky-miller-alim-ringgold-yaara-valey/) •Performance Works NW • Portland, OR
+2025-04-19 | [Extradition Spring Concert](https://extraditionpdx.com/calendar) • Leaven Community Center • Portland, OR
+2025-02-27 | Public Nature • FLOCK Dance Center • Portland, OR
+2025-02-15 | [Extradition Plays Goldstein](https://extraditionpdx.com/calendar) • Portland, OR
+2025-02-01 | [workshop 3](https://pwnw-pdx.org/2024/12/05/feb-1-workshop-3-seth-nehil-cat-ross-anthony-j-stillabower/) •Performance Works NW • Portland, OR
+
+2024-11-09 | [Extradition Plays Goldstein](https://extraditionpdx.com/calendar) • Portland, OR
+2024-10-19 | [Extradition Plays Goldstein](https://extraditionpdx.com/calendar) • Portland, OR
+2024-09-28 | [workshop 2](https://pwnw-pdx.org/2024/08/20/workshop-2/) • Performance Works NW • Portland, OR
+2024-07-29 | [noise night](https://pwnw-pdx.org/2024/07/10/july-29-noise-night-wilson-shook-stephanie-lavon-trotter-and-dana-jnnfrsn/) with [Wilson Shook](https://www.otherghosts.net/index.php/about/), [Rebecca Novak](https://www.rebeccanovak.net/home) and [dana jnnfrsn](https://youtu.be/0j7IE0uNFZo?si=swxihSLxLrmJmp6Y) • Performance Works NW • Portland, OR
+2024-07-20 | [Extradition Summer Concert](https://extraditionpdx.com/calendar) • Performance Works NW • Portland, OR
+2024-06-01 | [workshop 1](https://pwnw-pdx.org/2024/04/20/june-1-workshop-1-new-in-progress-sound-and-music/) • Performance Works NW • Portland, OR
+2024-04-27 | [Extradition Spring Concert](https://extraditionpdx.com/calendar) • Leaven Community Center • Portland, OR
+2024-02-10 | [Extradition Winter Concert](https://extraditionpdx.com/calendar) • Leaven Community Center • Portland, OR
+
+2023-11-09 | [AUXART High Water](https://www.auxart.net/high-water) with [Linda Austin](https://pwnw-pdx.org/linda-austin-dance/) • [Building 5](https://www.buildingfive.org) • Portland, OR
+2023-10-21 | [Extradition Fall Concert](https://extraditionpdx.com/calendar) • Leaven Community Center • Portland, OR
+2023-09-16, 2023-09-17, 2023-09-23, 2023-09-24 | Linda Austin's [3 Miles of Possible](https://pwnw-pdx.org/portfolio/3-miles-of-possible/) • Performance Works NW • Portland, OR
+2023-08-09 | [Maccabee/Mitas/Trotter](https://pwnw-pdx.org/2023/07/21/8-9-maccabee-mitas-trotter/) • Performance Works NW • Portland, OR
+2023-07-22 | [Extradition Summer Concert](https://extraditionpdx.com/calendar) • Performance Works NW • Portland, OR
+2023-05-06 | [an evening of improvisation](https://pwnw-pdx.org/2023/04/17/may-6-an-evening-of-improvisation/) • Performance Works NW • Portland, OR
+2023-04-22 | [Extradition Spring Concert](https://extraditionpdx.com/calendar) • Leaven Community • Portland, OR
+2023-02-11 | [Extradition Plays Corner](https://extraditionpdx.com/calendar) • PWNW • Portland, OR
+2023-01-21 | [Extradition Plays Corner](https://extraditionpdx.com/calendar) • Leaven Community • Portland, OR
+
+2022-10-15 | [Extradition Fall Concert](https://extraditionpdx.com/calendar) • Leaven Community • Portland, OR
+2022-10-08 | Wildskil Studio Open House
+2022-08-14 | 4pm • [LIMITS](https://limts.com/) • Open Studio with [Corrie Befort](https://cbefort.com/) & [Jason E Anderson](https://jasoneanderson.net/) • [Performance Works NW](https://pwnw-pdx.org/2022/06/18/august-8-20-limits-corrie-beffort-jason-anderson-alembic-parent-residency/) • Portland, OR
+2022-04-16 | [Extradition Spring Concert](https://extraditionpdx.com/calendar) • Leaven Community • Portland, OR
+
+2021-10-24 | [Maxx Katz'](https://www.maxxkatz.com/) Yelling Choir • [Congress Yard Projects](https://congressyardprojects.wordpress.com/)
+2021-10-15 | [Noise Concerns](https://noiseconcerns.bandcamp.com/releases) @ Turn! Turn! Turn! for [CMG's Improvisation Summit of Portland](https://creativemusicguild.org/improvisation-summit/)
+2021-04-15 | [PWNW Zoom Happy Hour](https://pwnw-pdx.org/2021/03/03/__trashed/) • with Ixnay • Worldwide
+
+2020-03-02 | [Noise Concerns](https://noiseconcerns.bandcamp.com/releases) • [CMG](https://creativemusicguild.org/) at [KEX](https://kexhotels.com/events) • Portland, OR
+2020-01-19 | [duo with Dan Sasaki, Floom, Krüd](https://www.facebook.com/events/1318283005018819/) • NO FUN • Portland, OR
+
+2019-12-09 | [STREWN](http://strewn.bpt.me/) a fundraising party for [Performance Works NW](https://pwnw-pdx.org/support/) • Portland, OR
+2019-12-06, 2019-12-07 | [_Split Chorus_](https://pwnw-pdx.org/2019/10/24/dec-6-7-%E2%95%91-dora-gaskill-stephanie-lavon-trotter-%E2%95%91-split-chorus/) a shared evening of works in progress with [Dora Gaskill](https://doragaskill.wordpress.com/) • PWNW • Portland, OR
+2019-11-15, 2019-11-16 | PANOPLY, a fundraising performance for [PWNW](https://pwnw-pdx.org/support/) • PWNW • Portland, OR
+2019-10-19 | [Extradition Series](https://www.extradition-series.com/) • Leaven Community • Portland, OR
+2019-10-13 | [Holy Goats!](https://pwnw-pdx.org/2019/09/03/oct-13-%E2%95%91-holy-goats-returns/) (improvised music + dance) • Performance Works NW • Portland, OR
+2019-09-06 | with [Jason E Anderson](https://jasoneanderson.net/) and [RM Francis](https://www.rmfrancis.net/) • Leaven Community • Portland, OR
+2019-08-15 | with [Thollem McDonas](https://thollem.com/index.html) and [Micheal Stirling](https://michaelstirling.bandcamp.com/releases) • Turn! Turn! Turn! • Portland, OR
+2019-07-27 | [Extradition Series](https://www.extradition-series.com/) • Performance Works NW • Portland, OR
+2019-06-19 | ASLO at [CMG Outset Series](https://creativemusicguild.org/outset-series/) • Turn! Turn! Turn! • Portland, OR
+2019-04-19, 2019-04-20 | [_and there was a new voice which you slowly recognize as your own_](https://www.goldenorgan.com/and-there-was-a-new-voice-which-you-slowly-recognized-as-your-own.html) • Performance Works NW • Portland, OR
+2019-04-06 | on air with [Mammal in Crime on Bachelard's Panty Drawer](https://www.freeformportland.org/program/?show_name=bachelards-panty-drawer) • Freeform Portland
+2019-03-29 | [Torse, Golden Organ, TETRAHEDRON](https://www.facebook.com/events/256169735275339/) • Leaven Community • Portland, OR
+2019-02-06 | CMG Sound Foundry • Turn! Turn! Turn! • Portland, OR
+
+2018-10-20 | [Extradition Series](https://www.facebook.com/events/240463533266306/) • Leaven Community Center • Portland, OR
+2018-09-21 | [uneasy trio](https://uneasytrio.bandcamp.com/) • [Turn! Turn! Turn!](https://www.facebook.com/events/591113897984495/) • Portland, OR
+2018-07-14 | [Ten Tiny Dances](https://www.beavertonoregon.gov/1268/Ten-Tiny-Dances) with [Linda Austin Dance](https://pwnw-pdx.org/linda-austin-dance/) • Beaverton, OR
+2018-07-07 | [uneasy trio](https://uneasytrio.bandcamp.com/) at CMG's [Improvisation Summit of Portland](https://creativemusicguild.org/improvisation-summit/) • DISJECTA • Portland, OR
+2018-05-17 | [uneasy trio](https://uneasytrio.bandcamp.com/)/a field folded/chloe alexandra • Leaven Community Center • Portland, OR
+2018-03-26 | Amy Conway's [_he moves like an ocean_](https://amyconwayart.wordpress.com/projects/he-moves-like-the-ocean-a-performance/hemoves/) • Performance Works NW • Portland, OR
+2018-02-07 | [ad hoc improvisation with the CMG](https://creativemusicguild.org/february-ad-hoc-improvisation/) • Turn! Turn! Turn! • Portland, OR
+2018-02-02 | McCowen/Rhodes/[uneasy trio](https://uneasytrio.bandcamp.com/) • Leaven Community Center • Portland, OR
+
+2017-10-27 to 2017-10-29 | new vocal composition for Nancy Ellis' [_Nous, on va danser_](http://www.portlandmercury.com/theater/2017/10/25/19417850/nous-on-va-danser-breaks-through-the-boys-club-of-dance) • Studio 2 at N.E.W. • Portland, OR
+2017-08-31 | with [Dina Maccabee](http://www.dinamaccabee.com/) and Little One • [Open Signal](https://www.opensignalpdx.org/) • Portland, OR
+2017-07-14 to 2017-07-16 | [Apparatus](https://www.daniellerossperformance.com/togetherness-1) by Danielle Ross • DISJECTA • Portland, OR
+2017-07-07 | Your Respondents • DISJECTA • Portland, OR
+
+2016-11-04 to 2016-11-06 | [Obstacles and Victory Songs](https://pwnw-pdx.org/2016/09/30/nov-4-6-obstacles-victory-songs/) • Performance Works NW • Portland, OR
+2016-10-20 | [Smith/Trotter/Gilbert/Spacht](https://www.facebook.com/events/330327090644257/) • Turn Turn Turn • Portland, OR
+2016-06-30 | works-in-process sharing with [Marissa Rae Niederhause](http://www.marissa-rae-n.com/)r • FLOCK • Portland, OR
+2016-06-03 | CMG's [Improvisation Summit of Portland](http://www.creativemusicguild.org/improvisation-summit/) • DISJECTA • Portland, OR
+
+2015-12-11 | _Three Voices_ (with [Megan O'Donoghue](http://meganodonoghue.com/) and [Julia Tillinghast](http://juliaclaretillinghast.com/)) • LACUNA • Portland, OR
+2015-11-13, 2015-11-14 | [_it's really hard_](https://pwnw-pdx.org/2015/10/09/november-dunaway-austin-ellis-gaskill-trotter/) Alembic Resident Artist Showcase • Performance Works NW • Portland, OR
+2015-08-19 | CMG [Outset Series](http://www.creativemusicguild.org/outset-series/) • Turn Turn Turn • Portland, OR
+2015-03-24 | Alembic Artists Open Studio • [Performance Works NW](http://pwnw-pdx.org/) • Portland, OR
+2015-01-22 | with Alyssa Reed-Stuewe and [Takahiro Yamamoto](http://takahiroyamamoto.com/) • [Beacon Sound](http://www.wearebeaconsound.com/) • Portland, OR
+
+2014-07-26 | [ATTEMPT//](https://www.stephanielavontrotter.com/attempt.html) a MFA thesis presentation • Goddard College • Plainfield, VT
+2014-05-03 | sounding with//film with the improvised sound collective • MAC 650 Gallery • Middletown, CT
+2014-04-27 | songs and conduction by Sean Sonderegger • Crowell Concert Hall • Middletown, CT
+2014-04-27 | _The Four Domestics_ by Nathan Friedman • Crowell Concert Hall • Middletown, CT
+2014-03-25 | with the improvised sound collective • for [Artists for World Peace](http://www.artistsforworldpeace.org/one-child-one-concert/) • Hubbard House • Middletown, CT
+
+2013-11-23 | Wesleyan Experimental Music Festival • Russell House • Middletown, CT
+2013-11-09 | collaboration with [Anne Rhodes](http://annerhodes.net/) • Uncertainty Music Series • Never Ending Books • New Haven, CT
+2013-11-03 | TROTTERtrotter • MAC 650 Gallery • Middletown, CT
+2013-10-17 | new songs for voice and piano by [Nathan Friedman](http://nathanfriedmanmusic.wordpress.com/) • Wesleyan University • Middletown, CT
+2013-07-12 | Island Moving Company's _Nuit Blanche_ • Bellevue House • Newport, RI
+2013-05-16 | Hartford Phase Shift • Hartford, CT
+2013-05-05 | with the improvised sound collective • MAC 650 Gallery • Middletown, CT
+2013-05-04 | with Liz Allbee • Take Your Time//The Uncertainty Music Series • THE BIG ROOM • New Haven, CT
+2013-05-01 | with Andrew Colwell • an evening of works by [Liz Allbee](http://www.lizallbee.net/) • Wesleyan University • Middletown, CT
+2013-04-11 | _collaboration with 49 brainerd_ • Middletown, CT
+
+2012-12-08 | John Cage's _Songbooks_ • Wesleyan University • Middletown, CT
+2012-11-28 | with Anthony Braxton's Large Ensemble • Wesleyan University • Middletown, CT
+2012-09-09 | _waiting to be moved_ • MoMA PS1 • LIC, NY
+
+2011-05-13 | Salon • Gallery1412 • Seattle, WA

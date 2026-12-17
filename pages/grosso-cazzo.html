@@ -1,0 +1,37 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "grosso cazzo" %}
+
+{% block main %}
+<section class="intro dark">
+  <h1>grosso cazzo: un'opera della signora</h1>
+  <div>
+    <p>(big dick; a lady's play) A solo exploration on her return home after a decade's absence, the trying on and shedding of other identities, the merging of many self's, and Saturn's looming presence, faltering through these things and more in an Opera in three short acts.</p>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2 class="centered"><a href="https://pwnw-pdx.org/2015/10/09/november-dunaway-austin-ellis-gaskill-trotter/">Performance Works NW November 13 &amp; 14, 2015</a></h2>
+  <p class="centered">photos by <a href="https://chelseapetrakis.com">Chelsea Petrakis</a></p>
+  {{ blocks.photo_grid([
+    ("grosso-cazzo-01", "legs emerge from a white tarp at the back of the stage, lit in blue"),
+    ("grosso-cazzo-04", "a performed promenades wearing a white tarp as a gown or cape"),
+    ("grosso-cazzo-06", "a white tarp falls off a performer, shadows in duplicate of the performer cast upon the back wall"),
+    ("grosso-cazzo-14", "a person wearing a golden sleeping bag with a gloved hand reaching around"),
+    ("grosso-cazzo-petrakis-3", "a person stands on the top of a stair case in the middle of a stage, wearing a gold sleeping bag with little white balloons popping out of the top"),
+    ("grosso-cazzo-12", "person is crouched over electronics, singing into a microphone in underwear and nylons"),
+    ("grosso-cazzo-24", "a person stands in underwear and nylons with their hands up gesturing as they sing"),
+    ("grosso-cazzo-19", "a stage is littered with electronics, a red sleeping bag, little white balloons and a performer adjusts their nylons"),
+  ]) }}
+</section>
+
+<section class="text">
+  <h2 class="small">Composed + Performed by Stephanie Lavon Trotter</h2>
+  <p>part of the <a href="https://pwnw-pdx.org/about/alembic-resident-artists-program/">Performance Works NW Alembic Resident Artist Program</a></p>
+</section>
+
+<section class="player">
+  <p class="centered small">video documentation by <a href="https://sethnehil.net">Seth Nehil</a></p>
+  {{ blocks.vimeo(335281950, "ece8c213a2", "grosso cazzo: un'opera della signora (big dick; a lady's play)") }}
+</section>
+{% endblock %}

@@ -1,0 +1,27 @@
+[project]
+name = "stephanietrotter-com"
+version = "0.1.0"
+description = "Stephanie Lavon Trotter's website: static pages, published with GitHub Pages"
+readme = "README.md"
+authors = [
+    { name = "Ryan Jarvis", email = "828557+Cabalist@users.noreply.github.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "jinja2>=3.1",
+    "markdown-it-py>=4",
+    "pillow>=12",
+]
+
+[project.scripts]
+stephanietrotter-com = "stephanietrotter_com:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "beautifulsoup4>=4.15.0",
+    "pytest>=9",
+]

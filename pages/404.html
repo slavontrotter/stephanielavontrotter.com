@@ -1,0 +1,16 @@
+{% extends "_layout.html" %}
+{% set title = "page not found" %}
+
+{% block main %}
+<section class="text">
+  <h1>page not found</h1>
+  <p>There's nothing at this address. Try the <a href="./">home page</a>.</p>
+</section>
+<script>
+  // Some old links end in a slash. Send /about/ to /about, if there is such a page.
+  if (location.pathname.endsWith("/")) {
+    const page = location.origin + location.pathname.slice(0, -1);
+    fetch(page, { method: "HEAD" }).then((answer) => answer.ok && location.replace(page + location.search + location.hash));
+  }
+</script>
+{% endblock %}

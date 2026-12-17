@@ -1,0 +1,40 @@
+{% extends "_layout.html" %}
+{% import "_blocks.html" as blocks %}
+{% set title = "Sight Shadow" %}
+
+{% block main %}
+<section class="intro dark">
+  <h1>Sight Shadow</h1>
+  <div>
+    <p><em>Sight Shadow</em> is the vulnerable place where we expose and illuminate the cultural underbellies that hold us hostage, distract our reality, disrupt our momentum. A place investigating Body, Desire, Death and Power. Casting the audience as Male Gaze, <em>Sight Shadow</em> performs Female Hysteria from an individual's herstory. Something about Opera. Sounds.</p>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2 class="centered"><a href="https://pwnw-pdx.org/2016/09/30/nov-4-6-obstacles-victory-songs/">Performance Works NW November 4-6, 2016</a></h2>
+  <p class="centered">photos by Anke Schuettler</p>
+  {{ blocks.photo_grid([
+    ("sight-shadow-3065", "two people on stage in their underclothes move small lights around their body to illuminate parts, small white balloons are strewn about the stage floor"),
+    ("sight-shadow-3047", "a body stands in darkness with a small light in each hand casting shadows on their body"),
+    ("sight-shadow-3185", "in a clear cape a person stands in front of a light"),
+    ("sight-shadow-3078", "three people lay on a floor in clear capes illuminated by a blue-hued light from above"),
+    ("sight-shadow-3099", "three people are piled upon each other, a mass of limbs"),
+    ("sight-shadow-3164", "in a clear cape a person stands in front of a light"),
+    ("sight-shadow-3140", "in a clear cape a person stands facing a light"),
+    ("sight-shadow-3146", "three people on stage, lights illuminate them from behind casting shadows on the ceiling"),
+    ("sight-shadow-3193", "crouched along the edge, three people on stage, lights illuminate them from behind casting shadows on the ceiling"),
+    ("sight-shadow-3070", "three people step into plastic capes"),
+  ]) }}
+</section>
+
+<section class="text">
+  <h2 class="small">Directed, Produced + Composed by Stephanie Lavon Trotter</h2>
+  <p class="credits">in collaboration with <strong>Nancy Ellis</strong> and <strong>Dora Gaskill</strong><br>
+  Recorded audio mixed/mastered by <strong>TROTTERtrotter</strong>, with sounds collected and created by the ensemble</p>
+</section>
+
+<section class="player">
+  <p class="centered small"><a href="https://vimeo.com/335923623">Video documentation</a> by <strong>Eric Nordstrom</strong></p>
+  {{ blocks.vimeo(335923623, "c6577939dd", "Sight Shadow") }}
+</section>
+{% endblock %}
